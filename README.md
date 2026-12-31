@@ -2,7 +2,7 @@
 
 **Full-stack developer and data analyst intern from Pune, India.** I build web apps with the MERN stack and turn data into dashboards people can use.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-omgunturkar.me-2b3fb5?style=for-the-badge)]([https://omgunturkar.me](https://personal-portfolio-mu-ten-53.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-OmGunturkar-2b3fb5?style=for-the-badge)]([https://omgunturkar.me](https://personal-portfolio-mu-ten-53.vercel.app/))
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge)](https://linkedin.com/in/omgunturkar24)
 [![Email](https://img.shields.io/badge/Email-Say_hello-c5221f?style=for-the-badge)](mailto:omgunturkar@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-View-333333?style=for-the-badge)](https://drive.google.com/file/d/1WAmQ6h3KpTxMasbzDwq3kIuO_HXoHs-d/view?usp=sharing)
